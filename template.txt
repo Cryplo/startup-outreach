@@ -1,0 +1,18 @@
+Hi,
+
+I heard about {{COMPANY}} and love what you're building!
+
+{{WHY_YOURE_EXCITED_ABOUT_COMPANY}}
+
+A little about me (I've attached my resume as `resume.pdf` as well):
+- I'm studying computer science.
+- Most of my prior experience is with {{TECH1}} and {{TECH2}}, but I am always happy to learn new technologies.
+- I've been building software projects end to end and enjoy learning quickly in startup environments.
+
+I'm already committed for Summer 2026, but I'd love to explore whether there could be a fit for part-time engineering work during Fall 2026. I'd be excited to help out during the school year and would love to find a time to chat if that could be useful.
+
+Thank you!
+
+Best,
+{{SENDER_NAME}}
+{{SENDER_EMAIL}}

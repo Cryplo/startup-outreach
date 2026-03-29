@@ -1,0 +1,19 @@
+priority,realism,source,startup_name,website,source_page,team_size_signal,stage_signal,sector,description,why_realistic,email_angle,personalization_hook,contact_name,contact_email,outreach_status,email_source,email_confidence,draft_subject,draft_body,last_error
+Test,Test,Manual,Fall Startup,https://example.com,,,,Developer Tools,A developer tools startup,,I enjoy building internal tools and product infrastructure.,I like teams that build sharp developer products for technical users.,Taylor,taylor@example.com,Drafted,,,Student interested in helping Fall Startup,"Hi Taylor,
+
+I heard about Fall Startup and love what you're building!
+
+I like teams that build sharp developer products for technical users. I enjoy building internal tools and product infrastructure.
+
+A little about me (resume attached as well):
+- I'm studying computer science.
+- I've been building software projects end to end and enjoy learning quickly in startup environments.
+- Most of my prior experience is with Python and TypeScript, but I am always happy to learn new technologies.
+
+I'm already committed for Summer 2026, but I'd love to explore whether there could be a fit for part-time engineering work during Fall 2026. I'd be excited to help out during the school year and would love to find a time to chat if that could be useful.
+
+Thank you!
+
+Best,
+Your Name
+you@example.com",

@@ -1,0 +1,9 @@
+priority,realism,source,startup_name,website,source_page,team_size_signal,stage_signal,sector,description,why_realistic,email_angle,personalization_hook,contact_name,contact_email,outreach_status,email_source,email_confidence,draft_subject,draft_body,last_error
+Test,Test,Manual,AgentMail Test,https://example.com,,,,Software,Test send through AgentMail,,Brief test of the outreach pipeline.,This is a direct test email to verify sending works end to end.,Taylor,taylor@example.com,Sent,,,Student interested in helping AgentMail Test,"Hi Taylor,
+
+I’m a computer science student reaching out because AgentMail Test stood out to me. This is a direct test email to verify sending works end to end. Brief test of the outreach pipeline. I’ve been building software projects end-to-end and I’m looking for ways to contribute at a startup where I can be useful across product and engineering.
+
+If it would be helpful, I’d love to send over a few relevant projects or grab a short call. You can reach me at you@example.com.
+
+Best,
+Your Name",
